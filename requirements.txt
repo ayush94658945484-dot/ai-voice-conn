@@ -1,0 +1,6 @@
+python-dotenv
+pyautogui
+sounddevice
+soundfile
+numpy
+vosk
